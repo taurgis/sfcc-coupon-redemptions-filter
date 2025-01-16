@@ -1,0 +1,57 @@
+# Stream Filter Coupons
+
+This project provides a script to stream an XML file, filter coupon redemptions based on a specified start date, and validate the resulting XML against an XSD schema.
+
+## Prerequisites
+
+- Node.js
+- npm
+
+## Installation
+
+1. Clone the repository:
+   ```sh
+   git clone <repository-url>
+   cd <repository-directory>
+   ```
+
+2. Install the required npm packages:
+   ```sh
+   npm install
+   ```
+
+## Usage
+
+To run the script, use the following command:
+
+```sh
+node index.js -i <input-xml-file> -o <output-xml-file> -d <start-date> -x <xsd-file>
+```
+
+### Options
+
+- `-i, --input <path>`: Input XML file path (required)
+- `-o, --output <path>`: Output XML file path (required)
+- `-d, --date <date>`: Start date in ISO format (required)
+- `-x, --xsd <path>`: XSD file path for validation (optional, defaults to `couponredemption.xsd`)
+
+### Example
+
+```sh
+node index.js -i input.xml -o output.xml -d 2022-10-01T00:00:00.000Z -x schema.xsd
+```
+
+This command will:
+
+1. Read the `input.xml` file.
+2. Filter coupon redemptions with a creation time on or after `2022-10-01T00:00:00.000Z`.
+3. Write the filtered data to `output.xml`.
+4. Validate the `output.xml` file against `schema.xsd`.
+
+## Validation
+
+The script uses the `libxmljs` library to validate the generated XML file against the provided XSD schema. If the XML is valid, a success message is logged. If invalid, the validation errors are logged.
+
+## License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
