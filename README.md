@@ -13,8 +13,8 @@ Working with delta files will accelerate the importing process during a realm sp
 
 1. Clone the repository:
    ```sh
-   git clone <repository-url>
-   cd <repository-directory>
+   git clone git@github.com:taurgis/sfcc-coupon-redemptions-filter.git
+   cd sfcc-coupon-redemptions-filter
    ```
 
 2. Install the required npm packages:
