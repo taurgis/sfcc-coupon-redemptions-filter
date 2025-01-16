@@ -1,6 +1,8 @@
-# Stream Filter Coupons
+# SFCC: Coupon Redemptions Filter
 
-This project provides a script to stream an XML file, filter coupon redemptions based on a specified start date, and validate the resulting XML against an XSD schema.
+This project offers a script to stream an XML file, filter coupon redemptions by a specified start date, and validate the resulting XML against an XSD schema. Since the standard Salesforce B2C Commerce Cloud Business Manager does not allow filtering coupon redemptions by their creation date, this script can extract the necessary data.
+
+Working with delta files will accelerate the importing process during a realm split.
 
 ## Prerequisites
 
