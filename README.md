@@ -1,5 +1,7 @@
 # SFCC: Coupon Redemptions Filter
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/taurgis)
+
 This project offers a script to stream an XML file, filter coupon redemptions by a specified start date, and validate the resulting XML against an XSD schema. Since the standard Salesforce B2C Commerce Cloud Business Manager does not allow filtering coupon redemptions by their creation date, this script can extract the necessary data.
 
 Working with delta files will accelerate the importing process during a realm split.
@@ -57,3 +59,9 @@ The script uses the `libxmljs` library to validate the generated XML file agains
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+## Support
+
+If this script helps, you can buy me a coffee.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/taurgis)
